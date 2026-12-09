@@ -1,19 +1,26 @@
-# README
+# 桌面萌化计划！超可爱的「奶龙鼠标主题」一键安装器来啦 🦖✨
 
-## About
+每天对着电脑工作、学习，是不是看腻了系统自带的黑白小箭头？
 
-This is the official Wails Vue-TS template.
+今天给大家安排一款超治愈的桌面小神器——**奶龙鼠标主题安装器**！无需折腾控制面板，也不用担心改坏系统设置，打开软件点一下，你的电脑光标就能瞬间变成呆萌可爱的奶龙！
 
-You can configure the project by editing `wails.json`. More information about the project settings can be found
-here: https://wails.io/docs/reference/project-config
+> **[图片占位 1：文章封面 / 奶龙鼠标指针动态效果预览图]**
 
-## Live Development
+---
 
-To run in live development mode, run `wails dev` in the project directory. This will run a Vite development
-server that will provide very fast hot reload of your frontend changes. If you want to develop in a browser
-and have access to your Go methods, there is also a dev server that runs on http://localhost:34115. Connect
-to this in your browser, and you can call your Go code from devtools.
+### 为什么推荐这个安装器？
 
-## Building
+以前在网上下载鼠标主题包，往往要手动解压、右键安装 `inf`、再到控制面板里翻半天方案列表，对普通用户很不友好。而这款工具把整套流程做成了一个**极简绿色单文件程序**：
 
-To build a redistributable, production mode package, use `wails build`.
+1. **一键应用，即点即换**  
+   内置全套 17 个标准系统指针（包含正常选择、手型链接、文本输入以及超萌的奶龙动态加载动画）。点击 **「应用鼠标主题」**，自动完成注册与系统刷新，无需重启或注销，光标立刻生效！
+
+2. **鼠标大小随心调，高分屏也清晰**  
+   觉得高分辨率屏幕下指针太小看不清？界面内置 **「鼠标大小」**滑块，支持 `32px ~ 128px` 实时调节。直接调用 Windows 原生缩放机制，放大后依然清晰利落。
+
+3. **自动备份，随时一键还原**  
+   担心换完不习惯？程序在修改主题或调整大小前，都会自动备份你原本的鼠标配置。想换回原来的样子，只需点击 **「恢复」**或**「卸载主题」**，立刻乾坤大挪移，绝不留垃圾文件。
+
+---
+
+快给你的电脑桌面换上这只可可爱爱的小奶龙吧～ 💛
